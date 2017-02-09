@@ -52,7 +52,21 @@ Tmbién he quitado el parámetro options (que no tengo claro qué es...)
 
 ## Test3
 
-He probado un cuadrado con anchura de 0.2mm. También lo corta. Es decir, que con el driver de linux no hace falta que la anchura de las líneas sea de 0.02mm, puede ser cualquiera, mientra sea roja
+He probado un cuadrado con anchura de 0.2mm. También lo corta. Es decir, que **con el driver de linux NO hace falta que la anchura de las líneas sea de 0.02mm**, puede ser cualquiera, mientra sea **roja**
+
+## Test 4
+
+Probando curvas de Bezier... Todo ok  :-)  Prueba de la flor. Va de lujo!!!!!
+
+```
+$ ./epilog 123 obi1 test1 1 < test/test3-bezier.ps 
+No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpgray -sOutputFile=/tmp/epilog-4454.bmp /tmp/epilog-4454.eps > /tmp/epilog-4454.vector
+Width 14400 Height 7200 Bytes 14400 Line 43200
+Raster power=100 speed=100
+```
+
+
 
 # Más información. Por procesar...
 * [Info 1](http://wiki.fablab.is/wiki/Epilog_Mini_24)
