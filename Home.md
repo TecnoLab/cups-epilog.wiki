@@ -66,6 +66,18 @@ Width 14400 Height 7200 Bytes 14400 Line 43200
 Raster power=100 speed=100
 ```
 
+## Test 5
+
+Prueba de orden de cortado. Se ha dibujado primero un "1". Luego un "2", pero se han colocado en diferente orden: Más cerca del origen el 2 y luego el 1
+
+Se ha cortado primero el 1 y luego el 2. Es decir, EN ORDEN DE CREACIÓN.  "**EL ORDEN IMPORTA**"
+
+Cómo podríamos cambiar el orden???????
+
+## Parámetros
+
+### Carton de 4mm de grosor
+* **Corte**: vp=50/vs=50/vf=500/rm=grey/af
 
 
 # Más información. Por procesar...
