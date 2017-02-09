@@ -130,6 +130,17 @@ Potencia al 50%. Ha cortado la capa superior del cartón, dejando el interior. S
 
 ## Raster 2
 
+Potencia al 10%. ¡Éxito! Ahora ya el cuadrado se ha grabado bien, sin llegar a perforar. Y con un tono interesante. Hay que hacer más pruebas con otros objetos. Se ha usado el modo Monocromo
+
+```
+$ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=5/vs=50/vf=500/rm=mono/af/rp=10/rs=50"
+$ ./epilog 123 obi1 raster1  < test/test9-raster.ps No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpmono -sOutputFile=/tmp/epilog-5374.bmp /tmp/epilog-5374.eps > /tmp/epilog-5374.vector
+Width 14400 Height 7200 Bytes 1800 Line 1800
+Raster power=10 speed=50
+```
+## Raster 3
+
 
 
 
