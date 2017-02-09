@@ -92,6 +92,20 @@ Width 14400 Height 7200 Bytes 14400 Line 43200
 Raster power=100 speed=100
 ```
 
+## Test 8
+
+Probando la vectorizacion automática de inkscape (traze bitmaps). Funciona genial! Probado con el logo de la alianza rebelde. ¡OK!
+
+```
+$ ./epilog 123 obi1 test7  < test/test8-alianza-rebelde.ps 
+: No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpgray -sOutputFile=/tmp/epilog-4988.bmp /tmp/epilog-4988.eps > /tmp/epilog-4988.vector
+Width 14400 Height 7200 Bytes 14400 Line 43200
+Raster power=100 speed=100
+```
+
+
+
 ## Parámetros
 
 ### Carton de 4mm de grosor
