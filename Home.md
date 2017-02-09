@@ -116,6 +116,21 @@ No such file or directory
 Width 14400 Height 7200 Bytes 14400 Line 43200
 Raster power=100 speed=100
 ```
+## Raster1
+
+Primera prueba de raster sobre cartón de 4mm. Probamos a grabar un rectángulo negro
+```
+$ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=5/vs=50/vf=500/rm=mono/af/rp=50/rs=50"
+$ ./epilog 123 obi1 raster1  < test/test9-raster.ps : No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpmono -sOutputFile=/tmp/epilog-5321.bmp /tmp/epilog-5321.eps > /tmp/epilog-5321.vector
+Width 14400 Height 7200 Bytes 1800 Line 1800
+Raster power=50 speed=50
+```
+Potencia al 50%. Ha cortado la capa superior del cartón, dejando el interior. Se ve que tiene demasiada potencia
+
+## Raster 2
+
+
 
 
 ## Parámetros
