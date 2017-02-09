@@ -194,8 +194,7 @@ Raster power=15 speed=50
 ## Parámetros
 
 ### Carton de 4mm de grosor
-* **Corte**: vp=50/vs=50/vf=500/rm=grey/af
-* **Grabado**: vp=5/vs=50/vf=500/rm=mono/af/rp=15/rs=50
+* **Corte y grabado**: vp=50/vs=50/vf=500/rm=mono/af/rp=15/rs=50
 
 ### Papel reciclado
 * **Corte**: vp=5/vs=50/vf=500/rm=grey/af
