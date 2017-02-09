@@ -74,6 +74,12 @@ Se ha cortado primero el 1 y luego el 2. Es decir, EN ORDEN DE CREACIÓN.  "**EL
 
 Cómo podríamos cambiar el orden???????
 
+## Test 6
+
+Test de orden de cortado. Primero se corta lo que haya en la primera capa (del fondo). Luego en la siguiente. Y así sucesivamente. ¡¡BIEN!!
+
+EL ORDEN DE CORTADO SE DETERMINA POR LAS CAPAS. PRIMERO SE CORTA LA CAPA INFERIOR, LUEGO LAS SUPERIORES
+
 ## Parámetros
 
 ### Carton de 4mm de grosor
