@@ -1,6 +1,6 @@
 # Notas sobre Epilog mini 18 y Linux
 
-* Dimensiones de la cama: 457.2 x 304,8
+* Dimensiones de la cama: 457.2 x 304,8 (mm)
 * Dirección IP: 192.168.1.200
 
 Se puede hacer **ping**
