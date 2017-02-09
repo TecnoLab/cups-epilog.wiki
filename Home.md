@@ -141,13 +141,25 @@ Raster power=10 speed=50
 ```
 ## Raster 3
 
+Prueba de texto. OK! he subido la potencia al 15%. Parece que va un poquito mejor
 
+```
+$ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=5/vs=50/vf=500/rm=mono/af/rp=15/rs=50"
+$ ./epilog 123 obi1 raster1  < test/test10-raster-test.ps No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpmono -sOutputFile=/tmp/epilog-5536.bmp /tmp/epilog-5536.eps > /tmp/epilog-5536.vector
+Width 14400 Height 7200 Bytes 1800 Line 1800
+Raster power=15 speed=50
+```
+## Corte y raster
+
+Ejemplo de mezclado de las dos técnicas: grabado y corte en cartón
 
 
 ## Parámetros
 
 ### Carton de 4mm de grosor
 * **Corte**: vp=50/vs=50/vf=500/rm=grey/af
+* **Grabado**: vp=5/vs=50/vf=500/rm=mono/af/rp=15/rs=50
 
 ### Papel reciclado
 * **Corte**: vp=5/vs=50/vf=500/rm=grey/af
