@@ -3,8 +3,8 @@
 
 
 # Más información. Por procesar...
-* [](http://wiki.fablab.is/wiki/Epilog_Mini_24)
-* [](http://wiki.fablab.is/wiki/Epilog_Mini_24)
+* [Info 1](http://wiki.fablab.is/wiki/Epilog_Mini_24)
+* [Info 2](http://wiki.fablab.is/wiki/How_to_use_the_Epilog_Laser_Mini)
 
 
 
