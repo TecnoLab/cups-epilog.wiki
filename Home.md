@@ -154,6 +154,17 @@ Raster power=15 speed=50
 
 Ejemplo de mezclado de las dos técnicas: grabado y corte en cartón
 
+¡¡FUNCIONA!!!
+
+```
+$ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=50/vs=50/vf=500/rm=mono/af/rp=15/rs=50"
+$ ./epilog 123 obi1 raster1  < test/test11-raster-corte.ps 
+No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpmono -sOutputFile=/tmp/epilog-5656.bmp /tmp/epilog-5656.eps > /tmp/epilog-5656.vector
+Width 14400 Height 7200 Bytes 1800 Line 1800
+Raster power=15 speed=50
+```
+
 
 ## Parámetros
 
