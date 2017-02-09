@@ -36,7 +36,7 @@ El autofocus ha funcionado
 Todo ha ido bien salvo que el círculo que le he mandado cortar no lo ha cerrado
 El mensaje de error de fichero no encontrado no tengo claro porqué es...
 
-# Test2
+## Test2
 
 He movido el círculo al origen y lo he convertido a trazos (opción object to path)
 Ahora el círculo ha salido perfecto!!!! :-)
