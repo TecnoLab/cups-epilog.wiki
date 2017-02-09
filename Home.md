@@ -50,6 +50,10 @@ Raster power=100 speed=100
 ```
 Tmbién he quitado el parámetro options (que no tengo claro qué es...)
 
+## Test3
+
+He probado un cuadrado con anchura de 0.2mm. También lo corta. Es decir, que con el driver de linux no hace falta que la anchura de las líneas sea de 0.02mm, puede ser cualquiera, mientra sea roja
+
 # Más información. Por procesar...
 * [Info 1](http://wiki.fablab.is/wiki/Epilog_Mini_24)
 * [Info 2](http://wiki.fablab.is/wiki/How_to_use_the_Epilog_Laser_Mini)
