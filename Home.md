@@ -1,5 +1,7 @@
 # Notas sobre Epilog mini 18 y Linux
 
+## LOG
+
 * Dimensiones de la cama: 457.2 x 304,8 (mm)
 * Dirección IP: 192.168.1.200
 
@@ -33,6 +35,20 @@ El trabajo se ha enviado a la cortadora como Job 1.test1
 El autofocus ha funcionado
 Todo ha ido bien salvo que el círculo que le he mandado cortar no lo ha cerrado
 El mensaje de error de fichero no encontrado no tengo claro porqué es...
+
+# Test2
+
+He movido el círculo al origen y lo he convertido a trazos (opción object to path)
+Ahora el círculo ha salido perfecto!!!! :-)
+
+```
+$ ./epilog 123 obi1 test1 1 < test/test1-casino-chip.ps 
+No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpgray -sOutputFile=/tmp/epilog-4043.bmp /tmp/epilog-4043.eps > /tmp/epilog-4043.vector
+Width 14400 Height 7200 Bytes 14400 Line 43200
+Raster power=100 speed=100
+```
+Tmbién he quitado el parámetro options (que no tengo claro qué es...)
 
 # Más información. Por procesar...
 * [Info 1](http://wiki.fablab.is/wiki/Epilog_Mini_24)
