@@ -104,12 +104,27 @@ Width 14400 Height 7200 Bytes 14400 Line 43200
 Raster power=100 speed=100
 ```
 
+## Test9
+
+Pruebas con papel reciclado. Velocidad: 50%. Potencia: 5% Funciona de puta madre
+
+```
+$ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=5/vs=50/vf=500/rm=grey/af"
+$ ./epilog 123 obi1 test7  < test/test3-bezier.ps 
+No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpgray -sOutputFile=/tmp/epilog-5131.bmp /tmp/epilog-5131.eps > /tmp/epilog-5131.vector
+Width 14400 Height 7200 Bytes 14400 Line 43200
+Raster power=100 speed=100
+```
 
 
 ## Parámetros
 
 ### Carton de 4mm de grosor
 * **Corte**: vp=50/vs=50/vf=500/rm=grey/af
+
+### Papel reciclado
+* **Corte**: vp=5/vs=50/vf=500/rm=grey/af
 
 
 # Más información. Por procesar...
