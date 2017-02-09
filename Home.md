@@ -3,7 +3,7 @@
 * Dimensiones de la cama: 457.2 x 304,8
 * Dirección IP: 192.168.1.200
 
-Se puede hacer ping
+Se puede hacer **ping**
 
 ```
 $ ping 192.168.1.200
