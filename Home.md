@@ -22,7 +22,8 @@ Prueba con cortado de cartón:
 
 ```
 $ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=50/vs=50/vf=500/rm=grey/af" 
-$ ./epilog 123 obi1 test1 1 options < test/test1-casino-chip.ps No such file or directory
+$ ./epilog 123 obi1 test1 1 options < test/test1-casino-chip.ps
+No such file or directory
 /usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpgray -sOutputFile=/tmp/epilog-3918.bmp /tmp/epilog-3918.eps > /tmp/epilog-3918.vector
 Width 14400 Height 7200 Bytes 14400 Line 43200
 Raster power=100 speed=100
@@ -31,6 +32,7 @@ Raster power=100 speed=100
 El trabajo se ha enviado a la cortadora como Job 1.test1
 El autofocus ha funcionado
 Todo ha ido bien salvo que el círculo que le he mandado cortar no lo ha cerrado
+El mensaje de error de fichero no encontrado no tengo claro porqué es...
 
 # Más información. Por procesar...
 * [Info 1](http://wiki.fablab.is/wiki/Epilog_Mini_24)
