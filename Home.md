@@ -177,7 +177,19 @@ Width 14400 Height 7200 Bytes 1800 Line 1800
 Raster power=15 speed=50
 ```
 
+## Llavero Tecnolab-La-Rueca. Prueba 2
 
+Esta ha salido un poquito mejor:
+
+```
+$ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=50/vs=40/vf=500/rm=mono/af/rp=15/rs=50"
+
+obijuan@Dagobah ~/develop/TecnoLab/cups-epilog
+$ ./epilog 123 obi1 raster1  < test/Llavero-tecnolab-carton.ps : No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpmono -sOutputFile=/tmp/epilog-6221.bmp /tmp/epilog-6221.eps > /tmp/epilog-6221.vector
+Width 14400 Height 7200 Bytes 1800 Line 1800
+Raster power=15 speed=50
+```
 
 ## Parámetros
 
