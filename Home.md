@@ -164,6 +164,19 @@ No such file or directory
 Width 14400 Height 7200 Bytes 1800 Line 1800
 Raster power=15 speed=50
 ```
+## Llavero Tecnolab-La-Rueca
+
+Primera prueba del llavero: Grabado y corte. ¡Funciona! Aunque le ha faltado un pelín de potencia de corte
+
+```
+$ export DEVICE_URI="epilog://192.168.1.200/Legend/vp=50/vs=50/vf=500/rm=mono/af/rp=15/rs=50"
+$ ./epilog 123 obi1 raster1  < test/Llavero-tecnolab-carton.ps 
+No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpmono -sOutputFile=/tmp/epilog-6157.bmp /tmp/epilog-6157.eps > /tmp/epilog-6157.vector
+Width 14400 Height 7200 Bytes 1800 Line 1800
+Raster power=15 speed=50
+```
+
 
 
 ## Parámetros
