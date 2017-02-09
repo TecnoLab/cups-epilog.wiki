@@ -80,6 +80,18 @@ Test de orden de cortado. Primero se corta lo que haya en la primera capa (del f
 
 EL ORDEN DE CORTADO SE DETERMINA POR LAS CAPAS. PRIMERO SE CORTA LA CAPA INFERIOR, LUEGO LAS SUPERIORES
 
+## Test 7
+
+Prueba de texto. Hay que convertir el texto a trazos....  ¡¡Funciona de puta madre!!. He simplificado ligeramente el comando para enviar a la impresora:
+
+```
+$ ./epilog 123 obi1 test7  < test/test7-texto.ps 
+No such file or directory
+/usr/bin/gs -q -dBATCH -dNOPAUSE -r600 -g14400x7200 -sDEVICE=bmpgray -sOutputFile=/tmp/epilog-4871.bmp /tmp/epilog-4871.eps > /tmp/epilog-4871.vector
+Width 14400 Height 7200 Bytes 14400 Line 43200
+Raster power=100 speed=100
+```
+
 ## Parámetros
 
 ### Carton de 4mm de grosor
