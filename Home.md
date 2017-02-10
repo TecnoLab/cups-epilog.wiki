@@ -191,6 +191,10 @@ Width 14400 Height 7200 Bytes 1800 Line 1800
 Raster power=15 speed=50
 ```
 
+## Pruebas acreditación brakers
+
+
+
 ## Parámetros
 
 ### Carton de 4mm de grosor
