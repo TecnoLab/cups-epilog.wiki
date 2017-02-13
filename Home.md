@@ -196,7 +196,12 @@ TODO
 
 ## Instalación del driver de impresión
 
-* Copiar el ejecutable epilog en /usr/lib/cups/backend
+```sh
+$ sudo apt install libcups2-dev
+$ gcc -o epilog `cups-config --cflags` cups-epilog.c `cups-config --libs`
+$ cp epilog /usr/lib/cups/backend
+```
+
 * Crear una impresora nueva, con los parametros:
 -URI: epilog://192.168.1.200/Legend/vp=50/vs=40/vf=500/rm=mono/af/rp=15/rs=50
 (u otros parámetros)  
