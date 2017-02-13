@@ -199,7 +199,7 @@ TODO
 ```sh
 $ sudo apt install libcups2-dev
 $ gcc -o epilog `cups-config --cflags` cups-epilog.c `cups-config --libs`
-$ cp epilog /usr/lib/cups/backend
+$ sudo cp epilog /usr/lib/cups/backend
 ```
 
 * Crear una impresora nueva, con los parametros:
