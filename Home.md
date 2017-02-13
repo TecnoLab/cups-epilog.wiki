@@ -199,10 +199,10 @@ TODO
 * Copiar el ejecutable epilog en /usr/lib/cups/backend
 * Crear una impresora nueva, con los parametros:
 -URI: epilog://192.168.1.200/Legend/vp=50/vs=40/vf=500/rm=mono/af/rp=15/rs=50
-(u otros parámetros)
--Modelo: Generic (PostScript Printer Foomatic)
--Desde Inkscape exportar a Postcript
--Al imprimir: Pestaña de Page Setup/Custom Orientation: Reverse Portrait
+(u otros parámetros)  
+-Modelo: Generic (PostScript Printer Foomatic)  
+-Desde Inkscape exportar a Postcript  
+-Al imprimir: Pestaña de Page Setup/Custom Orientation: Reverse Portrait  
 
 ## Parámetros
 
